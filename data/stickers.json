@@ -1,0 +1,37 @@
+{
+    "categoryName": "Стікери",
+    "items": [
+        {
+            "id": 1,
+            "name": "Набір стікерів Cute",
+            "shortname": "cute_stickers",
+            "description": "Набір милих стікерів для блокнота або ноутбука.",
+            "price": 120,
+            "image": "https://placehold.co/200x200?text=Sticker+1"
+        },
+        {
+            "id": 2,
+            "name": "Стікери для бренду",
+            "shortname": "brand_stickers",
+            "description": "Стікери з логотипом для пакування товарів.",
+            "price": 180,
+            "image": "https://placehold.co/200x200?text=Sticker+2"
+        },
+        {
+            "id": 3,
+            "name": "Вінілові стікери",
+            "shortname": "vinyl_stickers",
+            "description": "Міцні стікери з водостійким покриттям.",
+            "price": 200,
+            "image": "https://placehold.co/200x200?text=Sticker+3"
+        },
+        {
+            "id": 4,
+            "name": "Стікери на замовлення",
+            "shortname": "custom_stickers",
+            "description": "Індивідуальний дизайн і друк стікерів.",
+            "price": 250,
+            "image": "https://placehold.co/200x200?text=Sticker+4"
+        }
+    ]
+}

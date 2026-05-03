@@ -1,0 +1,37 @@
+{
+    "categoryName": "Календарі",
+    "items": [
+        {
+            "id": 1,
+            "name": "Настінний календар",
+            "shortname": "wall_calendar",
+            "description": "Календар для дому або офісу на поточний рік.",
+            "price": 350,
+            "image": "https://placehold.co/200x200?text=Calendar+1"
+        },
+        {
+            "id": 2,
+            "name": "Настільний календар",
+            "shortname": "desk_calendar",
+            "description": "Компактний календар для робочого столу.",
+            "price": 280,
+            "image": "https://placehold.co/200x200?text=Calendar+2"
+        },
+        {
+            "id": 3,
+            "name": "Фото-календар",
+            "shortname": "photo_calendar",
+            "description": "Календар з особистими фотографіями клієнта.",
+            "price": 450,
+            "image": "https://placehold.co/200x200?text=Calendar+3"
+        },
+        {
+            "id": 4,
+            "name": "Корпоративний календар",
+            "shortname": "business_calendar",
+            "description": "Календар з логотипом компанії.",
+            "price": 500,
+            "image": "https://placehold.co/200x200?text=Calendar+4"
+        }
+    ]
+}

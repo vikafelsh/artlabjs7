@@ -1,0 +1,37 @@
+{
+    "categoryName": "Постери",
+    "items": [
+        {
+            "id": 1,
+            "name": "Мінімалістичний постер",
+            "shortname": "minimal_poster",
+            "description": "Постер у простому сучасному стилі для інтер'єру.",
+            "price": 250,
+            "image": "https://placehold.co/200x200?text=Poster+1"
+        },
+        {
+            "id": 2,
+            "name": "Арт-постер",
+            "shortname": "art_poster",
+            "description": "Яскравий постер з авторською ілюстрацією.",
+            "price": 320,
+            "image": "https://placehold.co/200x200?text=Poster+2"
+        },
+        {
+            "id": 3,
+            "name": "Мотиваційний постер",
+            "shortname": "quote_poster",
+            "description": "Постер з короткою мотиваційною фразою.",
+            "price": 220,
+            "image": "https://placehold.co/200x200?text=Poster+3"
+        },
+        {
+            "id": 4,
+            "name": "Постер на замовлення",
+            "shortname": "custom_poster",
+            "description": "Індивідуальний постер за побажанням клієнта.",
+            "price": 400,
+            "image": "https://placehold.co/200x200?text=Poster+4"
+        }
+    ]
+}
